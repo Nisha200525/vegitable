@@ -1,0 +1,133 @@
+.home{
+ background-image: url('../Assets/gvvv.jpg');
+ background-size: cover;
+ background-position: center;
+ height: 100vh;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+}
+.home2{
+  text-align: center;
+  background-color: rgba(0, 100, 0, 0.47);
+  font-style: italic;
+  padding: 70px 70px;
+  margin: 20px 20px;
+  color: aliceblue;
+
+}
+.btn button{
+    padding: 10px;
+    border: none;
+   background-color: rgb(7, 92, 7);
+   border-radius: 20px;
+   color: rgb(244, 245, 246);
+   cursor: pointer;
+   font-size: 15px;
+}
+button:hover{
+    color: black;
+    background-color: rgb(33, 227, 33);
+}
+.icons {
+  padding: 20px;
+  margin: 20px;
+}
+
+.icons i{
+  font-size: 70px;
+  color: rgb(62, 92, 11);
+  background-color: rgb(247, 157, 233);
+  padding: 20px 20px;
+  margin: 20px 20px;
+  border-radius: 50%;
+}
+.icons i:hover{
+ background-color: rgb(167, 232, 102);
+}
+.delivery{
+  display: flex;
+  justify-content:center;
+  text-align: center;
+}
+ .vegimg .imgs img{
+  width: 300px;
+}
+.vegquality{
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  padding:20px 20px ;
+  margin: 20px 20px;
+
+}
+.imgs{
+ position: relative;
+ padding: 20px 20px;
+ margin: 20px 0px;
+ 
+}
+
+.imgs h3{
+  position: absolute;
+  bottom: 25px;
+  background-color: rgba(21, 93, 22, 0.892);
+  padding: 5px;
+  color: aliceblue;
+ 
+}
+.products{
+  text-align: center;
+  padding: 30px 30px;
+  margin: 30px 30px;
+ 
+}
+.products h3{
+  font-style: italic;
+  color: rgb(95, 185, 5);
+}
+
+.imagess img{
+  width: 280px;
+
+
+}
+
+.imagess{
+border: 1px solid rgb(223, 221, 221);
+margin: 30px;
+}
+.image2{
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  
+}
+.image2 h1{
+  font-size: 16px;
+ font-style: oblique;
+}
+
+/* img{
+  
+} */
+
+/* @media (320) and (480){
+  .home{
+    display: block;
+  }
+  .delivery{
+    display: block;
+  }
+  .vegimg{
+    display: block;
+  }
+} */
+ /* @media (min-width:320px)and(max-width:420px) {
+  .home{
+    display: block;
+  }
+  .vegquality{
+    display: block;
+  }
+ } */

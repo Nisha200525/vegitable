@@ -1,0 +1,39 @@
+.footerpart{
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 20px;
+    margin:70px 70px;
+}
+.menu a{
+  text-decoration: none;
+  display: block;
+  color: black;
+  margin: 8px 0px;
+ padding: 8px 0px;
+ font-size: 17px;
+}
+.footpart p{
+    margin: 8px 0px;
+    padding: 8px 0px;
+    font-size: 17px;
+}
+.form{
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(242, 241, 241);
+    padding: 50px 30px;
+    margin: 0px;
+}
+.form2{
+    font-size: 18px;
+}
+.form input{
+    padding: 15px;
+   width: 250px;
+}
+.form button{
+    padding: 15px;
+    background-color: #82ae46;
+    border: none;
+    cursor: pointer;
+}

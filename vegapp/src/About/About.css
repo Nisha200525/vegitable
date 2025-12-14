@@ -1,0 +1,57 @@
+.aboute{
+     background-image: url('../Assets/bg_1.jpg\ \(1\).webp');
+     height: 70vh;
+    background-size: cover;
+  background-position: center;
+
+}
+.imageeee img{
+    width: 600px;
+    height: 400px;
+
+}
+.imageeee{
+      display: flex;
+     justify-content: space-around;
+     /* text-align: center;  */
+     padding: 90px 90px;   
+      font-size: 19px; 
+      background-color: rgb(242, 246, 246);
+}
+
+.contentt{
+     padding: 40px 40px;
+     margin: 20px 10px;
+}
+.contentt .btn{
+    justify-self: start;
+    margin: 20px 0px;
+}
+.free{
+     background-image: url('../Assets/bg_3.jpg.webp');
+     height: 50vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    display: flex;
+    justify-content: space-around;
+    /* text-align: center; */
+    align-items: center;
+}
+.free h1{
+   background-color: rgba(24, 140, 4, 0.064); 
+ font-style: italic;
+}
+/* .con{
+     text-align: center;
+   font-size: 17px;
+   margin: 5px 5px;
+   padding: 30px 30px;
+}
+
+.con h4{
+     color: rgb(32, 154, 32);
+     
+} */
+ 
+
